@@ -1,5 +1,7 @@
-my_work/post_training_comparison/data/** filter=lfs diff=lfs merge=lfs -text
-*.pt filter=lfs diff=lfs merge=lfs -text
 *.pth filter=lfs diff=lfs merge=lfs -text
+*.pt filter=lfs diff=lfs merge=lfs -text
 *.tar.gz filter=lfs diff=lfs merge=lfs -text
+my_work/post_training_comparison/data/* filter=lfs diff=lfs merge=lfs -text
+my_work/post_training_comparison/checkpoints/* filter=lfs diff=lfs merge=lfs -text
+my_work/post_training_comparison/data/** filter=lfs diff=lfs merge=lfs -text
 my_work/post_training_comparison/checkpoints/** filter=lfs diff=lfs merge=lfs -text
