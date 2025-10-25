@@ -1,0 +1,16 @@
+graph_penalty_cache:
+  enabled: true
+  invalidation:
+    early_epoch_frequency: 50
+    gamma_drift_threshold: 0.1
+    late_epoch_frequency: null
+    mid_epoch_frequency: 200
+  monitoring:
+    log_metrics: true
+    profile_performance: false
+    validation_frequency: 0.01
+  storage:
+    checkpoint_frequency: 1000
+    l1_size_mb: 10
+    l2_size_mb: 100
+  strategy: hybrid
